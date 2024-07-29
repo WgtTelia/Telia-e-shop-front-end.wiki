@@ -1,1 +1,1 @@
-Welcome to the -Telia-e-shop wiki!
+Welcome to the WGT Telia-e-shop wiki!
