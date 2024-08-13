@@ -1,11 +1,11 @@
-Optional Features:
+# Optional Features:
 
-Login/registration functionality.
+* Login/registration functionality.
 
-Next.js Server-side rendering for better SEO.
+* Next.js Server-side rendering for better SEO.
 
-Checkout process.
+* Checkout process.
 
-Backoffice for product and order management.
+* Backoffice for product and order management.
 
-Hosting on AWS.
+* Hosting on AWS.
