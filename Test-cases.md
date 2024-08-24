@@ -1,6 +1,7 @@
 # Contents
 
 * [Test cases for product card](#product-card)
+* [Test cases for lead form] (#lead-form)
 
 
 ***
