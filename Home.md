@@ -22,17 +22,17 @@ To foster team collaboration and practice following workflows and best practices
 
 ## Backend developer
 
-* Henrika Ragauske
+* Henrika Ragauske https://github.com/HenriRa
 
-## Frontend
+## Frontend developers
 
-* Tetiana Kozer
-* Dominika Wojewska
+* Tetiana Kozer https://github.com/KozerT
+* Dominika Wojewska https://github.com/WitchDevelops
 
 ## Quality assurance
 
-* Baiba Ziemule
-* Klaudija Balčaitytė
+* Baiba Ziemule https://github.com/BaibaZ
+* Klaudija Balčaitytė https://github.com/klabal
 
 # About the project
 
