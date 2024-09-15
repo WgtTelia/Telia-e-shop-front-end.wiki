@@ -83,6 +83,7 @@ After filling in all the mandatory fields, click the 'Place Order' button to sub
 
 ## Order Confirmation
 After submitting the order, a confirmation message will be displayed, confirming successful receipt of the order. 
+
 A 'Close' button is available to return to the main page or continue browsing.
 
 ![wiki_order](https://github.com/user-attachments/assets/d6615299-9a8b-4237-a9a8-ba5d1cba7c19)
