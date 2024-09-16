@@ -114,7 +114,7 @@ For icons, we're using react-icons.
 ### Endpoints
 All endpoints can be found [here](http://henrika.eu-central-1.elasticbeanstalk.com/swagger-ui/index.html).
 
-Example request URL: `http://henrika.eu-central-1.elasticbeanstalk.com/api/classifiers`
+<!--Example request URL: `http://henrika.eu-central-1.elasticbeanstalk.com/api/classifiers`-->
 Example response: 
 ```json
 {
