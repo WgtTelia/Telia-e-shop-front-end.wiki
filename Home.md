@@ -112,7 +112,7 @@ For icons, we're using react-icons.
 ## Backend
 
 ### Endpoints
-All endpoints can be found [here](http://henrika.eu-central-1.elasticbeanstalk.com/swagger-ui/index.html).
+<!--All endpoints can be found [here](http://henrika.eu-central-1.elasticbeanstalk.com/swagger-ui/index.html).-->
 
 <!--Example request URL: `http://henrika.eu-central-1.elasticbeanstalk.com/api/classifiers`-->
 Example response: 
