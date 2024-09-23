@@ -1,0 +1,1 @@
+Test cases for [order confirmation](https://docs.google.com/spreadsheets/d/1VtTXsg2i9eodTU_afqghb1_MiUa7B5mJHTOCI8IjWb0/edit?gid=1054525241#gid=1054525241) https://docs.google.com/spreadsheets/d/1VtTXsg2i9eodTU_afqghb1_MiUa7B5mJHTOCI8IjWb0/edit?gid=1054525241#gid=1054525241
