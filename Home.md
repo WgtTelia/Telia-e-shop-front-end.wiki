@@ -152,5 +152,5 @@ Example response:
 
 * How to write a regex that allows for extended latin and other unicode letter-like characters [StackOverflow question](https://stackoverflow.com/questions/11704182/regex-with-extended-latin-alphabet-%C3%A4-%C3%B6-%C3%BC-%C3%A8-%C3%9F)
 * Applying art direction in Next [Official Next.js documentation](https://nextjs.org/docs/app/api-reference/components/image#getimageprops)
-
+* Contrast checker tool to improve accessibility [WebAIM](https://webaim.org/resources/contrastchecker/)
 
