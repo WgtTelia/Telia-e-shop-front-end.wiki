@@ -1,1 +1,0 @@
-Test cases for product card file can be found [here](https://docs.google.com/spreadsheets/d/1VtTXsg2i9eodTU_afqghb1_MiUa7B5mJHTOCI8IjWb0/edit?gid=1677606195#gid=1677606195)
