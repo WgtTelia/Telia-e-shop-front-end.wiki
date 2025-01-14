@@ -22,12 +22,12 @@ DELETE requests:
 
 GET requests:
 
-/api/classifiers
-/api/shop/products
-/api/shop/products/{id}
+* /api/classifiers
+* /api/shop/products
+* /api/shop/products/{id}
 
 POST requests:
-/api/classifiers/productGroups
-/api/classifiers/priceIntervals
-/api/classifiers/colors
-/api/classifiers/brands
+* /api/classifiers/productGroups
+* /api/classifiers/priceIntervals
+* /api/classifiers/colors
+* /api/classifiers/brands
