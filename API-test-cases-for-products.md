@@ -24,7 +24,29 @@ GET requests:
 
 * /api/classifiers
 * /api/shop/products
+
+* Unauthorized Request:
+* Status Code: 401 Unauthorized
+* Response: {"error": "Authentication required"}
+* Service Unavailable:
+* Status Code: 503 Service Unavailable
+* Response: {"error": "Service is currently unavailable"}
+
 * /api/shop/products/{id}
+
+Error scenarios:
+
+* Invalid ID:
+* Status Code: 404 Not Found
+* Response: {"error": "Classifier not found"}
+* Unauthorized Request:
+* Status Code: 401 Unauthorized
+* Response: {"error": "Authentication required"}
+
+
+
+
+
 
 POST requests:
 * /api/classifiers/productGroups
