@@ -2,9 +2,9 @@ API test cases.
 
 Preconditions for all API endpoints: 
 
-The API is up and running.
-The id's for the endpoints are valid.
-The API returns a response within a reasonable time frame.
+> The API is up and running.
+> The id's for the endpoints are valid.
+> The API returns a response within a reasonable time frame.
 
 PUT requests:
 
