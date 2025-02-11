@@ -13,6 +13,12 @@ PUT requests:
 * /api/classifiers/colors/{id}
 * /api/classifiers/brands/{id}
 
+POST requests:
+* /api/classifiers/productGroups
+* /api/classifiers/priceIntervals
+* /api/classifiers/colors
+* /api/classifiers/brands
+
 DELETE requests:
 
 * /api/classifiers/productGroups/{id}
@@ -24,7 +30,7 @@ GET requests:
 
 *** /api/classifiers**
 
-Error scenarios:
+Typical error scenarios:
 
 Unauthorized Request:
 Status Code: 401 Unauthorized
@@ -32,22 +38,6 @@ Response: {"error": "Authentication required"}
 Service Unavailable:
 Status Code: 503 Service Unavailable
 Response: {"error": "Service is currently unavailable"}
-
-*** /api/shop/products **
-
-Error scenarios:
-
-Unauthorized Request:
-Status Code: 401 Unauthorized
-Response: {"error": "Authentication required"}
-Service Unavailable:
-Status Code: 503 Service Unavailable
-Response: {"error": "Service is currently unavailable"}
-
-*** /api/shop/products/{id}**
-
-Error scenarios:
-
 Invalid ID:
 Status Code: 404 Not Found
 Response: {"error": "Classifier not found"}
@@ -55,13 +45,87 @@ Unauthorized Request:
 Status Code: 401 Unauthorized
 Response: {"error": "Authentication required"}
 
+API endpoint test cases in file
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Klaudija/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Klaudija/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:186;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
+	{border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+  | Test case | Endpoint | Expected result | Status code
+-- | -- | -- | -- | --
+get | Fetch all products | /api/classifiers | {       "productGroups": [         "string"       ],       "brands": [         "string"       ],       "colors": [         "string"       ],       "priceIntervals": [         "string"       ],       "stockOptions": [         "string"       ]     } | 200
+get | Fetch a product with   an invalid/non-existent ID | /api/classifiers/{id} | Nothing | 404
+post | Create a new   classifier | /api/classifiers/ | {       "productGroups": [         "string"       ],       "brands": [         "string"       ],       "colors": [         "string"       ],       "priceIntervals": [         "string"       ],       "stockOptions": [         "string"       ]     } | 200
+post | Create a new   classifier with missing fields | /api/classifiers/ | Nothing | 400
+put | Update existing   classifier | /api/classifiers/{id} | {       "productGroups": [         "string"       ],       "brands": [         "string"       ],       "colors": [         "string"       ],       "priceIntervals": [         "string"       ],       "stockOptions": [         "string"       ]     } | 200
+  | Update existing   classifier with invalid fields | /api/classifiers/{id} | Nothing | 400
+delete | Delete classifier   with invalid id | /api/classifiers/{id} | Nothing | 404
+
+
+
+</body>
+
+</html>
+
+
+[api test cases.xlsx](https://github.com/user-attachments/files/18752466/api.test.cases.xlsx)
 
 
 
 
-
-POST requests:
-* /api/classifiers/productGroups
-* /api/classifiers/priceIntervals
-* /api/classifiers/colors
-* /api/classifiers/brands
