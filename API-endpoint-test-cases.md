@@ -206,6 +206,36 @@ put | Update existing brand | /api/classifiers/brands/{id} | {       "id": 0,  
   | Update existing brand   with invalid fields | /api/classifiers/brands/{id} | Nothing | 400
 delete | Delete brand with   invalid id | /api/classifiers/brands/{id} | Nothing | 404
   | Delete brand with   valid id | /api/classifiers/brands/{id} | Resource should be   deleted | 204
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Klaudija/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Klaudija/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+  | Test case | Endpoint | Expected result | Status code
+-- | -- | -- | -- | --
+get | Fetch all products | /api/shop/products | {       "content": [         {           "id": 0,           "productGroup":   "string",           "brand":   "string",           "code":   "string",           "name":   "string",           "shortDescription":   "string",           "orderCount":   0,           "productVariants":   [             {               "color":   "string",               "imgUrl":   "string",               "monthlyPrice":   0,               "defaultVariant":   true,               "stock": [                 {                   "qtyInStock":   0                 }               ]             }           ]         }       ],       "page": {         "size": 0,         "number": 0,         "totalElements":   0,         "totalPages": 0       }     } | 200
+  | Fetch a product with   an invalid/non-existent ID | /api/shop/products | Nothing | 404
+post | Create a new product | /api/shop/products | {       "content": [         {           "id": 0,           "productGroup":   "string",           "brand":   "string",           "code":   "string",           "name":   "string",           "shortDescription":   "string",           "orderCount":   0,           "productVariants":   [             {               "color":   "string",               "imgUrl":   "string",               "monthlyPrice":   0,               "defaultVariant":   true,               "stock": [                 {                   "qtyInStock":   0                 }               ]             }           ]         }       ],       "page": {         "size": 0,         "number": 0,         "totalElements":   0,         "totalPages": 0       }     } | 200
+  | Create a new product   with missing field | /api/shop/products | Nothing | 400
+  | Create a new product   with invalid prices | /api/shop/products | Nothing | 400
+put | Update existing   product | /api/shop/products | {       "content": [         {           "id": 0,           "productGroup":   "string",           "brand":   "string",           "code":   "string",           "name":   "string",           "shortDescription":   "string",           "orderCount":   0,           "productVariants":   [             {               "color":   "string",               "imgUrl":   "string",               "monthlyPrice":   0,               "defaultVariant":   true,               "stock": [                 {                   "qtyInStock":   0                 }               ]             }           ]         }       ],       "page": {         "size": 0,         "number": 0,         "totalElements":   0,         "totalPages": 0       }     } | 200
+  | Update existing   product with invalid fields | /api/shop/products | Nothing | 400
+delete | Delete product with   invalid id | /api/shop/products | Nothing | 404
+  | Delete product with   valid id | /api/shop/products | Resource should be   deleted | 204
 
 
 
@@ -221,7 +251,12 @@ delete | Delete brand with   invalid id | /api/classifiers/brands/{id} | Nothing
 
 
 
-[api test cases.xlsx](https://github.com/user-attachments/files/18752559/api.test.cases.xlsx)
+</body>
+
+</html>
+
+
+[api test cases.xlsx](https://github.com/user-attachments/files/18753885/api.test.cases.xlsx)
 
 
 
